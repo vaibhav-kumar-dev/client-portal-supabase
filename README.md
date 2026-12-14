@@ -2,7 +2,7 @@
 
 A client portal where each client signs in and sees only their own projects, tasks, files and invoices. Staff see every client and can edit. Invoices are paid with Stripe Checkout, and project changes sync to Airtable.
 
-**Live demo:** https://vaibhavkumar-wpdev.github.io/client-portal-supabase/
+**Live demo:** https://vaibhav-kumar-dev.github.io/client-portal-supabase/
 
 The demo runs free in your browser with sample data. Sign in as Alice or Ben (clients) or Sam (staff) and compare what each one can see. The "Data rules" page lets you try blocked actions, such as a client marking an invoice paid, and shows the database answer.
 
